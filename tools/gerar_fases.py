@@ -368,6 +368,7 @@ RAMPAS = {              # tipo: (largura, altura, ângulo da rampa em graus, mul
     "rampaG": (512, 192, 20.6, 1.4),
 }
 GRAVIDADE, QUEDA_MAX = 1500, 1000
+MARGEM = 48            # verificacao: o pouso tem que cair pelo menos isso para dentro do chao/plataforma
 
 # ---- dicas: (x onde o texto passa a valer, texto) por fase -------------
 DICAS = [
@@ -717,7 +718,7 @@ MAPAS = {
     ),
     "Fase2": dict(
         largura=12000, tempo=50, ceu=0.55, fundo="35,15,50", letreiros=12,
-        chao=[(0, 35), (40, 49), (54, 67), (79, 111), (132, 186)],
+        chao=[(0, 35), (40, 49), (54, 67), (78, 111), (132, 186)],
         rampas=[("rampa", 1920), ("rampa", 2816), ("rampa", 3968), ("rampa", 5504), ("rampaG", 6656),
                 ("rampa", 8512), ("rampa", 9472), ("rampa", 10432)],
         lombadas=[700, 1100, 1500, 10150],
@@ -733,7 +734,7 @@ MAPAS = {
     ),
     "Fase3": dict(
         largura=15000, tempo=55, ceu=0.25, fundo="20,10,35", letreiros=16,
-        chao=[(0, 59), (70, 233)],
+        chao=[(0, 59), (66, 233)],          # vao largo de 384 px depois do rampao (igual ao da Fase 1): passa sem turbo
         rampas=[("rampa", 960), ("rampa", 2240), ("rampaG", 3328), ("rampa", 4992), ("rampa", 7040),
                 ("rampa", 8320), ("rampa", 10048), ("rampaG", 11264), ("rampa", 13248)],
         lombadas=[600, 2000, 7700, 8000, 8900, 9300, 12600, 12900],
@@ -745,7 +746,7 @@ MAPAS = {
         chegada=14500,
         moedas=[("rampa", 960, (0.45, 0.7)), ("rampa", 10048, (0.45, 0.7, 0.95))],
         moedas_alto=[(7900 + 90 * i, ALTO - 40) for i in range(6)] + [(9050 + 90 * i, ALTO - 40) for i in range(6)],
-        turbo=[(3000, 3840)],
+        turbo=[],
     ),
 }
 # rampa da rota alta fica em cima das plataformas (base y = ALTO); demais rampas ficam no chão
@@ -988,7 +989,7 @@ def simula(nome, vel, atraso=0.0, turbo_trechos=None, freio_trechos=(), rastro=N
                 continue
             for (x0, x1, fy, nm) in superficies(nome, t):
                 ys = fy(x)
-                if x0 - 20 <= x <= x1 + 20 and y0 <= ys + 1 and y >= ys:
+                if x0 + MARGEM <= x <= x1 + 20 and y0 <= ys + 1 and y >= ys:
                     y, chao, lock = ys, True, False
                     eventos.append(("pouso", nm, round(x)))
                     break
@@ -1001,7 +1002,7 @@ def verificar():
     casos = {
         "Fase1": [("normal", VEL_NORMAL, []), ("turbo", VEL_TURBO, [])],
         "Fase2": [("normal", VEL_NORMAL, []), ("turbo", VEL_TURBO, [])],
-        "Fase3": [("normal + turbo no vão", VEL_NORMAL, None), ("turbo (rota alta)", VEL_TURBO, [])],
+        "Fase3": [("normal (rota baixa)", VEL_NORMAL, []), ("turbo (rota alta)", VEL_TURBO, [])],
     }
     for nome, lista in casos.items():
         for rotulo, vel, turbo in lista:

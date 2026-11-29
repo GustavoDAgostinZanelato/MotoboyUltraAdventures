@@ -2270,6 +2270,122 @@
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Solid">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>4256</x>
+                        <y>864</y>
+                        <z>60</z>
+                        <width>64</width>
+                        <height>192</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="chao" uid="30081">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>1</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Solid">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>4320</x>
+                        <y>864</y>
+                        <z>61</z>
+                        <width>64</width>
+                        <height>192</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="chao" uid="30082">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>2</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Solid">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>4384</x>
+                        <y>864</y>
+                        <z>62</z>
+                        <width>64</width>
+                        <height>192</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="chao" uid="30083">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Solid">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>4448</x>
+                        <y>864</y>
+                        <z>63</z>
+                        <width>64</width>
+                        <height>192</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="chao" uid="30084">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
                         <initial-frame>1</initial-frame>
                         <collisions>Enabled</collisions>
                     </properties>
@@ -2285,7 +2401,7 @@
                     <world>
                         <x>4512</x>
                         <y>864</y>
-                        <z>60</z>
+                        <z>64</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2295,7 +2411,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30081">
+                <instance type="chao" uid="30085">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2314,7 +2430,7 @@
                     <world>
                         <x>4576</x>
                         <y>864</y>
-                        <z>61</z>
+                        <z>65</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2324,7 +2440,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30082">
+                <instance type="chao" uid="30086">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2343,7 +2459,7 @@
                     <world>
                         <x>4640</x>
                         <y>864</y>
-                        <z>62</z>
+                        <z>66</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2353,7 +2469,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30083">
+                <instance type="chao" uid="30087">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2372,7 +2488,7 @@
                     <world>
                         <x>4704</x>
                         <y>864</y>
-                        <z>63</z>
+                        <z>67</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2382,7 +2498,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30084">
+                <instance type="chao" uid="30088">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2401,7 +2517,7 @@
                     <world>
                         <x>4768</x>
                         <y>864</y>
-                        <z>64</z>
+                        <z>68</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2411,7 +2527,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30085">
+                <instance type="chao" uid="30089">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2430,7 +2546,7 @@
                     <world>
                         <x>4832</x>
                         <y>864</y>
-                        <z>65</z>
+                        <z>69</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2440,7 +2556,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30086">
+                <instance type="chao" uid="30090">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2459,7 +2575,7 @@
                     <world>
                         <x>4896</x>
                         <y>864</y>
-                        <z>66</z>
+                        <z>70</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2469,7 +2585,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30087">
+                <instance type="chao" uid="30091">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2488,7 +2604,7 @@
                     <world>
                         <x>4960</x>
                         <y>864</y>
-                        <z>67</z>
+                        <z>71</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2498,7 +2614,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30088">
+                <instance type="chao" uid="30092">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2517,7 +2633,7 @@
                     <world>
                         <x>5024</x>
                         <y>864</y>
-                        <z>68</z>
+                        <z>72</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2527,7 +2643,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30089">
+                <instance type="chao" uid="30093">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2546,7 +2662,7 @@
                     <world>
                         <x>5088</x>
                         <y>864</y>
-                        <z>69</z>
+                        <z>73</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2556,7 +2672,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30090">
+                <instance type="chao" uid="30094">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2575,7 +2691,7 @@
                     <world>
                         <x>5152</x>
                         <y>864</y>
-                        <z>70</z>
+                        <z>74</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2585,7 +2701,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30091">
+                <instance type="chao" uid="30095">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2604,7 +2720,7 @@
                     <world>
                         <x>5216</x>
                         <y>864</y>
-                        <z>71</z>
+                        <z>75</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2614,7 +2730,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30092">
+                <instance type="chao" uid="30096">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2633,7 +2749,7 @@
                     <world>
                         <x>5280</x>
                         <y>864</y>
-                        <z>72</z>
+                        <z>76</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2643,7 +2759,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30093">
+                <instance type="chao" uid="30097">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2662,7 +2778,7 @@
                     <world>
                         <x>5344</x>
                         <y>864</y>
-                        <z>73</z>
+                        <z>77</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2672,7 +2788,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30094">
+                <instance type="chao" uid="30098">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2691,7 +2807,7 @@
                     <world>
                         <x>5408</x>
                         <y>864</y>
-                        <z>74</z>
+                        <z>78</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2701,7 +2817,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30095">
+                <instance type="chao" uid="30099">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2720,7 +2836,7 @@
                     <world>
                         <x>5472</x>
                         <y>864</y>
-                        <z>75</z>
+                        <z>79</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2730,7 +2846,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30096">
+                <instance type="chao" uid="30100">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2749,7 +2865,7 @@
                     <world>
                         <x>5536</x>
                         <y>864</y>
-                        <z>76</z>
+                        <z>80</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2759,7 +2875,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30097">
+                <instance type="chao" uid="30101">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2778,7 +2894,7 @@
                     <world>
                         <x>5600</x>
                         <y>864</y>
-                        <z>77</z>
+                        <z>81</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2788,7 +2904,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30098">
+                <instance type="chao" uid="30102">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2807,7 +2923,7 @@
                     <world>
                         <x>5664</x>
                         <y>864</y>
-                        <z>78</z>
+                        <z>82</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2817,7 +2933,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30099">
+                <instance type="chao" uid="30103">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2836,7 +2952,7 @@
                     <world>
                         <x>5728</x>
                         <y>864</y>
-                        <z>79</z>
+                        <z>83</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2846,7 +2962,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30100">
+                <instance type="chao" uid="30104">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2865,7 +2981,7 @@
                     <world>
                         <x>5792</x>
                         <y>864</y>
-                        <z>80</z>
+                        <z>84</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2875,7 +2991,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30101">
+                <instance type="chao" uid="30105">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2894,7 +3010,7 @@
                     <world>
                         <x>5856</x>
                         <y>864</y>
-                        <z>81</z>
+                        <z>85</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2904,7 +3020,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30102">
+                <instance type="chao" uid="30106">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2923,7 +3039,7 @@
                     <world>
                         <x>5920</x>
                         <y>864</y>
-                        <z>82</z>
+                        <z>86</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2933,7 +3049,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30103">
+                <instance type="chao" uid="30107">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2952,7 +3068,7 @@
                     <world>
                         <x>5984</x>
                         <y>864</y>
-                        <z>83</z>
+                        <z>87</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2962,7 +3078,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30104">
+                <instance type="chao" uid="30108">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -2981,7 +3097,7 @@
                     <world>
                         <x>6048</x>
                         <y>864</y>
-                        <z>84</z>
+                        <z>88</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -2991,7 +3107,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30105">
+                <instance type="chao" uid="30109">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3010,7 +3126,7 @@
                     <world>
                         <x>6112</x>
                         <y>864</y>
-                        <z>85</z>
+                        <z>89</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3020,7 +3136,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30106">
+                <instance type="chao" uid="30110">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3039,7 +3155,7 @@
                     <world>
                         <x>6176</x>
                         <y>864</y>
-                        <z>86</z>
+                        <z>90</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3049,7 +3165,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30107">
+                <instance type="chao" uid="30111">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3068,7 +3184,7 @@
                     <world>
                         <x>6240</x>
                         <y>864</y>
-                        <z>87</z>
+                        <z>91</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3078,7 +3194,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30108">
+                <instance type="chao" uid="30112">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3097,7 +3213,7 @@
                     <world>
                         <x>6304</x>
                         <y>864</y>
-                        <z>88</z>
+                        <z>92</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3107,7 +3223,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30109">
+                <instance type="chao" uid="30113">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3126,7 +3242,7 @@
                     <world>
                         <x>6368</x>
                         <y>864</y>
-                        <z>89</z>
+                        <z>93</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3136,7 +3252,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30110">
+                <instance type="chao" uid="30114">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3155,7 +3271,7 @@
                     <world>
                         <x>6432</x>
                         <y>864</y>
-                        <z>90</z>
+                        <z>94</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3165,7 +3281,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30111">
+                <instance type="chao" uid="30115">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3184,7 +3300,7 @@
                     <world>
                         <x>6496</x>
                         <y>864</y>
-                        <z>91</z>
+                        <z>95</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3194,7 +3310,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30112">
+                <instance type="chao" uid="30116">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3213,7 +3329,7 @@
                     <world>
                         <x>6560</x>
                         <y>864</y>
-                        <z>92</z>
+                        <z>96</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3223,7 +3339,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30113">
+                <instance type="chao" uid="30117">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3242,7 +3358,7 @@
                     <world>
                         <x>6624</x>
                         <y>864</y>
-                        <z>93</z>
+                        <z>97</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3252,7 +3368,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30114">
+                <instance type="chao" uid="30118">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3271,7 +3387,7 @@
                     <world>
                         <x>6688</x>
                         <y>864</y>
-                        <z>94</z>
+                        <z>98</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3281,7 +3397,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30115">
+                <instance type="chao" uid="30119">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3300,7 +3416,7 @@
                     <world>
                         <x>6752</x>
                         <y>864</y>
-                        <z>95</z>
+                        <z>99</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3310,7 +3426,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30116">
+                <instance type="chao" uid="30120">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3329,7 +3445,7 @@
                     <world>
                         <x>6816</x>
                         <y>864</y>
-                        <z>96</z>
+                        <z>100</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3339,7 +3455,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30117">
+                <instance type="chao" uid="30121">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3358,7 +3474,7 @@
                     <world>
                         <x>6880</x>
                         <y>864</y>
-                        <z>97</z>
+                        <z>101</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3368,7 +3484,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30118">
+                <instance type="chao" uid="30122">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3387,7 +3503,7 @@
                     <world>
                         <x>6944</x>
                         <y>864</y>
-                        <z>98</z>
+                        <z>102</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3397,7 +3513,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30119">
+                <instance type="chao" uid="30123">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3416,7 +3532,7 @@
                     <world>
                         <x>7008</x>
                         <y>864</y>
-                        <z>99</z>
+                        <z>103</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3426,7 +3542,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30120">
+                <instance type="chao" uid="30124">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3445,7 +3561,7 @@
                     <world>
                         <x>7072</x>
                         <y>864</y>
-                        <z>100</z>
+                        <z>104</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3455,7 +3571,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30121">
+                <instance type="chao" uid="30125">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3474,7 +3590,7 @@
                     <world>
                         <x>7136</x>
                         <y>864</y>
-                        <z>101</z>
+                        <z>105</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3484,7 +3600,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30122">
+                <instance type="chao" uid="30126">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3503,7 +3619,7 @@
                     <world>
                         <x>7200</x>
                         <y>864</y>
-                        <z>102</z>
+                        <z>106</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3513,7 +3629,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30123">
+                <instance type="chao" uid="30127">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3532,7 +3648,7 @@
                     <world>
                         <x>7264</x>
                         <y>864</y>
-                        <z>103</z>
+                        <z>107</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3542,7 +3658,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30124">
+                <instance type="chao" uid="30128">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3561,7 +3677,7 @@
                     <world>
                         <x>7328</x>
                         <y>864</y>
-                        <z>104</z>
+                        <z>108</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3571,7 +3687,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30125">
+                <instance type="chao" uid="30129">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3590,7 +3706,7 @@
                     <world>
                         <x>7392</x>
                         <y>864</y>
-                        <z>105</z>
+                        <z>109</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3600,7 +3716,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30126">
+                <instance type="chao" uid="30130">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3619,7 +3735,7 @@
                     <world>
                         <x>7456</x>
                         <y>864</y>
-                        <z>106</z>
+                        <z>110</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3629,7 +3745,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30127">
+                <instance type="chao" uid="30131">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3648,7 +3764,7 @@
                     <world>
                         <x>7520</x>
                         <y>864</y>
-                        <z>107</z>
+                        <z>111</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3658,7 +3774,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30128">
+                <instance type="chao" uid="30132">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3677,7 +3793,7 @@
                     <world>
                         <x>7584</x>
                         <y>864</y>
-                        <z>108</z>
+                        <z>112</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3687,7 +3803,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30129">
+                <instance type="chao" uid="30133">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3706,7 +3822,7 @@
                     <world>
                         <x>7648</x>
                         <y>864</y>
-                        <z>109</z>
+                        <z>113</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3716,7 +3832,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30130">
+                <instance type="chao" uid="30134">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3735,7 +3851,7 @@
                     <world>
                         <x>7712</x>
                         <y>864</y>
-                        <z>110</z>
+                        <z>114</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3745,7 +3861,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30131">
+                <instance type="chao" uid="30135">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3764,7 +3880,7 @@
                     <world>
                         <x>7776</x>
                         <y>864</y>
-                        <z>111</z>
+                        <z>115</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3774,7 +3890,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30132">
+                <instance type="chao" uid="30136">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3793,7 +3909,7 @@
                     <world>
                         <x>7840</x>
                         <y>864</y>
-                        <z>112</z>
+                        <z>116</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3803,7 +3919,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30133">
+                <instance type="chao" uid="30137">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3822,7 +3938,7 @@
                     <world>
                         <x>7904</x>
                         <y>864</y>
-                        <z>113</z>
+                        <z>117</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3832,7 +3948,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30134">
+                <instance type="chao" uid="30138">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3851,7 +3967,7 @@
                     <world>
                         <x>7968</x>
                         <y>864</y>
-                        <z>114</z>
+                        <z>118</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3861,7 +3977,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30135">
+                <instance type="chao" uid="30139">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3880,7 +3996,7 @@
                     <world>
                         <x>8032</x>
                         <y>864</y>
-                        <z>115</z>
+                        <z>119</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3890,7 +4006,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30136">
+                <instance type="chao" uid="30140">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3909,7 +4025,7 @@
                     <world>
                         <x>8096</x>
                         <y>864</y>
-                        <z>116</z>
+                        <z>120</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3919,7 +4035,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30137">
+                <instance type="chao" uid="30141">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3938,7 +4054,7 @@
                     <world>
                         <x>8160</x>
                         <y>864</y>
-                        <z>117</z>
+                        <z>121</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3948,7 +4064,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30138">
+                <instance type="chao" uid="30142">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3967,7 +4083,7 @@
                     <world>
                         <x>8224</x>
                         <y>864</y>
-                        <z>118</z>
+                        <z>122</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -3977,7 +4093,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30139">
+                <instance type="chao" uid="30143">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -3996,7 +4112,7 @@
                     <world>
                         <x>8288</x>
                         <y>864</y>
-                        <z>119</z>
+                        <z>123</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4006,7 +4122,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30140">
+                <instance type="chao" uid="30144">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4025,7 +4141,7 @@
                     <world>
                         <x>8352</x>
                         <y>864</y>
-                        <z>120</z>
+                        <z>124</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4035,7 +4151,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30141">
+                <instance type="chao" uid="30145">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4054,7 +4170,7 @@
                     <world>
                         <x>8416</x>
                         <y>864</y>
-                        <z>121</z>
+                        <z>125</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4064,7 +4180,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30142">
+                <instance type="chao" uid="30146">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4083,7 +4199,7 @@
                     <world>
                         <x>8480</x>
                         <y>864</y>
-                        <z>122</z>
+                        <z>126</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4093,7 +4209,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30143">
+                <instance type="chao" uid="30147">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4112,7 +4228,7 @@
                     <world>
                         <x>8544</x>
                         <y>864</y>
-                        <z>123</z>
+                        <z>127</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4122,7 +4238,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30144">
+                <instance type="chao" uid="30148">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4141,7 +4257,7 @@
                     <world>
                         <x>8608</x>
                         <y>864</y>
-                        <z>124</z>
+                        <z>128</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4151,7 +4267,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30145">
+                <instance type="chao" uid="30149">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4170,7 +4286,7 @@
                     <world>
                         <x>8672</x>
                         <y>864</y>
-                        <z>125</z>
+                        <z>129</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4180,7 +4296,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30146">
+                <instance type="chao" uid="30150">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4199,7 +4315,7 @@
                     <world>
                         <x>8736</x>
                         <y>864</y>
-                        <z>126</z>
+                        <z>130</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4209,7 +4325,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30147">
+                <instance type="chao" uid="30151">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4228,7 +4344,7 @@
                     <world>
                         <x>8800</x>
                         <y>864</y>
-                        <z>127</z>
+                        <z>131</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4238,7 +4354,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30148">
+                <instance type="chao" uid="30152">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4257,7 +4373,7 @@
                     <world>
                         <x>8864</x>
                         <y>864</y>
-                        <z>128</z>
+                        <z>132</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4267,7 +4383,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30149">
+                <instance type="chao" uid="30153">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4286,7 +4402,7 @@
                     <world>
                         <x>8928</x>
                         <y>864</y>
-                        <z>129</z>
+                        <z>133</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4296,7 +4412,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30150">
+                <instance type="chao" uid="30154">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4315,7 +4431,7 @@
                     <world>
                         <x>8992</x>
                         <y>864</y>
-                        <z>130</z>
+                        <z>134</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4325,7 +4441,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30151">
+                <instance type="chao" uid="30155">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4344,7 +4460,7 @@
                     <world>
                         <x>9056</x>
                         <y>864</y>
-                        <z>131</z>
+                        <z>135</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4354,7 +4470,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30152">
+                <instance type="chao" uid="30156">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4373,7 +4489,7 @@
                     <world>
                         <x>9120</x>
                         <y>864</y>
-                        <z>132</z>
+                        <z>136</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4383,7 +4499,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30153">
+                <instance type="chao" uid="30157">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4402,7 +4518,7 @@
                     <world>
                         <x>9184</x>
                         <y>864</y>
-                        <z>133</z>
+                        <z>137</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4412,7 +4528,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30154">
+                <instance type="chao" uid="30158">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4431,7 +4547,7 @@
                     <world>
                         <x>9248</x>
                         <y>864</y>
-                        <z>134</z>
+                        <z>138</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4441,7 +4557,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30155">
+                <instance type="chao" uid="30159">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4460,7 +4576,7 @@
                     <world>
                         <x>9312</x>
                         <y>864</y>
-                        <z>135</z>
+                        <z>139</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4470,7 +4586,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30156">
+                <instance type="chao" uid="30160">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4489,7 +4605,7 @@
                     <world>
                         <x>9376</x>
                         <y>864</y>
-                        <z>136</z>
+                        <z>140</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4499,7 +4615,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30157">
+                <instance type="chao" uid="30161">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4518,7 +4634,7 @@
                     <world>
                         <x>9440</x>
                         <y>864</y>
-                        <z>137</z>
+                        <z>141</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4528,7 +4644,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30158">
+                <instance type="chao" uid="30162">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4547,7 +4663,7 @@
                     <world>
                         <x>9504</x>
                         <y>864</y>
-                        <z>138</z>
+                        <z>142</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4557,7 +4673,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30159">
+                <instance type="chao" uid="30163">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4576,7 +4692,7 @@
                     <world>
                         <x>9568</x>
                         <y>864</y>
-                        <z>139</z>
+                        <z>143</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4586,7 +4702,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30160">
+                <instance type="chao" uid="30164">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4605,7 +4721,7 @@
                     <world>
                         <x>9632</x>
                         <y>864</y>
-                        <z>140</z>
+                        <z>144</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4615,7 +4731,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30161">
+                <instance type="chao" uid="30165">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4634,7 +4750,7 @@
                     <world>
                         <x>9696</x>
                         <y>864</y>
-                        <z>141</z>
+                        <z>145</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4644,7 +4760,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30162">
+                <instance type="chao" uid="30166">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4663,7 +4779,7 @@
                     <world>
                         <x>9760</x>
                         <y>864</y>
-                        <z>142</z>
+                        <z>146</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4673,7 +4789,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30163">
+                <instance type="chao" uid="30167">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4692,7 +4808,7 @@
                     <world>
                         <x>9824</x>
                         <y>864</y>
-                        <z>143</z>
+                        <z>147</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4702,7 +4818,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30164">
+                <instance type="chao" uid="30168">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4721,7 +4837,7 @@
                     <world>
                         <x>9888</x>
                         <y>864</y>
-                        <z>144</z>
+                        <z>148</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4731,7 +4847,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30165">
+                <instance type="chao" uid="30169">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4750,7 +4866,7 @@
                     <world>
                         <x>9952</x>
                         <y>864</y>
-                        <z>145</z>
+                        <z>149</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4760,7 +4876,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30166">
+                <instance type="chao" uid="30170">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4779,7 +4895,7 @@
                     <world>
                         <x>10016</x>
                         <y>864</y>
-                        <z>146</z>
+                        <z>150</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4789,7 +4905,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30167">
+                <instance type="chao" uid="30171">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4808,7 +4924,7 @@
                     <world>
                         <x>10080</x>
                         <y>864</y>
-                        <z>147</z>
+                        <z>151</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4818,7 +4934,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30168">
+                <instance type="chao" uid="30172">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4837,7 +4953,7 @@
                     <world>
                         <x>10144</x>
                         <y>864</y>
-                        <z>148</z>
+                        <z>152</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4847,7 +4963,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30169">
+                <instance type="chao" uid="30173">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4866,7 +4982,7 @@
                     <world>
                         <x>10208</x>
                         <y>864</y>
-                        <z>149</z>
+                        <z>153</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4876,7 +4992,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30170">
+                <instance type="chao" uid="30174">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4895,7 +5011,7 @@
                     <world>
                         <x>10272</x>
                         <y>864</y>
-                        <z>150</z>
+                        <z>154</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4905,7 +5021,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30171">
+                <instance type="chao" uid="30175">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4924,7 +5040,7 @@
                     <world>
                         <x>10336</x>
                         <y>864</y>
-                        <z>151</z>
+                        <z>155</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4934,7 +5050,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30172">
+                <instance type="chao" uid="30176">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4953,7 +5069,7 @@
                     <world>
                         <x>10400</x>
                         <y>864</y>
-                        <z>152</z>
+                        <z>156</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4963,7 +5079,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30173">
+                <instance type="chao" uid="30177">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -4982,7 +5098,7 @@
                     <world>
                         <x>10464</x>
                         <y>864</y>
-                        <z>153</z>
+                        <z>157</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -4992,7 +5108,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30174">
+                <instance type="chao" uid="30178">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5011,7 +5127,7 @@
                     <world>
                         <x>10528</x>
                         <y>864</y>
-                        <z>154</z>
+                        <z>158</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5021,7 +5137,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30175">
+                <instance type="chao" uid="30179">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5040,7 +5156,7 @@
                     <world>
                         <x>10592</x>
                         <y>864</y>
-                        <z>155</z>
+                        <z>159</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5050,7 +5166,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30176">
+                <instance type="chao" uid="30180">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5069,7 +5185,7 @@
                     <world>
                         <x>10656</x>
                         <y>864</y>
-                        <z>156</z>
+                        <z>160</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5079,7 +5195,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30177">
+                <instance type="chao" uid="30181">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5098,7 +5214,7 @@
                     <world>
                         <x>10720</x>
                         <y>864</y>
-                        <z>157</z>
+                        <z>161</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5108,7 +5224,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30178">
+                <instance type="chao" uid="30182">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5127,7 +5243,7 @@
                     <world>
                         <x>10784</x>
                         <y>864</y>
-                        <z>158</z>
+                        <z>162</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5137,7 +5253,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30179">
+                <instance type="chao" uid="30183">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5156,7 +5272,7 @@
                     <world>
                         <x>10848</x>
                         <y>864</y>
-                        <z>159</z>
+                        <z>163</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5166,7 +5282,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30180">
+                <instance type="chao" uid="30184">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5185,7 +5301,7 @@
                     <world>
                         <x>10912</x>
                         <y>864</y>
-                        <z>160</z>
+                        <z>164</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5195,7 +5311,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30181">
+                <instance type="chao" uid="30185">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5214,7 +5330,7 @@
                     <world>
                         <x>10976</x>
                         <y>864</y>
-                        <z>161</z>
+                        <z>165</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5224,7 +5340,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30182">
+                <instance type="chao" uid="30186">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5243,7 +5359,7 @@
                     <world>
                         <x>11040</x>
                         <y>864</y>
-                        <z>162</z>
+                        <z>166</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5253,7 +5369,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30183">
+                <instance type="chao" uid="30187">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5272,7 +5388,7 @@
                     <world>
                         <x>11104</x>
                         <y>864</y>
-                        <z>163</z>
+                        <z>167</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5282,7 +5398,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30184">
+                <instance type="chao" uid="30188">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5301,7 +5417,7 @@
                     <world>
                         <x>11168</x>
                         <y>864</y>
-                        <z>164</z>
+                        <z>168</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5311,7 +5427,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30185">
+                <instance type="chao" uid="30189">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5330,7 +5446,7 @@
                     <world>
                         <x>11232</x>
                         <y>864</y>
-                        <z>165</z>
+                        <z>169</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5340,7 +5456,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30186">
+                <instance type="chao" uid="30190">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5359,7 +5475,7 @@
                     <world>
                         <x>11296</x>
                         <y>864</y>
-                        <z>166</z>
+                        <z>170</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5369,7 +5485,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30187">
+                <instance type="chao" uid="30191">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5388,7 +5504,7 @@
                     <world>
                         <x>11360</x>
                         <y>864</y>
-                        <z>167</z>
+                        <z>171</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5398,7 +5514,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30188">
+                <instance type="chao" uid="30192">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5417,7 +5533,7 @@
                     <world>
                         <x>11424</x>
                         <y>864</y>
-                        <z>168</z>
+                        <z>172</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5427,7 +5543,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30189">
+                <instance type="chao" uid="30193">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5446,7 +5562,7 @@
                     <world>
                         <x>11488</x>
                         <y>864</y>
-                        <z>169</z>
+                        <z>173</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5456,7 +5572,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30190">
+                <instance type="chao" uid="30194">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5475,7 +5591,7 @@
                     <world>
                         <x>11552</x>
                         <y>864</y>
-                        <z>170</z>
+                        <z>174</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5485,7 +5601,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30191">
+                <instance type="chao" uid="30195">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5504,7 +5620,7 @@
                     <world>
                         <x>11616</x>
                         <y>864</y>
-                        <z>171</z>
+                        <z>175</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5514,7 +5630,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30192">
+                <instance type="chao" uid="30196">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5533,7 +5649,7 @@
                     <world>
                         <x>11680</x>
                         <y>864</y>
-                        <z>172</z>
+                        <z>176</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5543,7 +5659,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30193">
+                <instance type="chao" uid="30197">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5562,7 +5678,7 @@
                     <world>
                         <x>11744</x>
                         <y>864</y>
-                        <z>173</z>
+                        <z>177</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5572,7 +5688,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30194">
+                <instance type="chao" uid="30198">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5591,7 +5707,7 @@
                     <world>
                         <x>11808</x>
                         <y>864</y>
-                        <z>174</z>
+                        <z>178</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5601,7 +5717,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30195">
+                <instance type="chao" uid="30199">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5620,7 +5736,7 @@
                     <world>
                         <x>11872</x>
                         <y>864</y>
-                        <z>175</z>
+                        <z>179</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5630,7 +5746,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30196">
+                <instance type="chao" uid="30200">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5649,7 +5765,7 @@
                     <world>
                         <x>11936</x>
                         <y>864</y>
-                        <z>176</z>
+                        <z>180</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5659,7 +5775,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30197">
+                <instance type="chao" uid="30201">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5678,7 +5794,7 @@
                     <world>
                         <x>12000</x>
                         <y>864</y>
-                        <z>177</z>
+                        <z>181</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5688,7 +5804,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30198">
+                <instance type="chao" uid="30202">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5707,7 +5823,7 @@
                     <world>
                         <x>12064</x>
                         <y>864</y>
-                        <z>178</z>
+                        <z>182</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5717,7 +5833,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30199">
+                <instance type="chao" uid="30203">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5736,7 +5852,7 @@
                     <world>
                         <x>12128</x>
                         <y>864</y>
-                        <z>179</z>
+                        <z>183</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5746,7 +5862,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30200">
+                <instance type="chao" uid="30204">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5765,7 +5881,7 @@
                     <world>
                         <x>12192</x>
                         <y>864</y>
-                        <z>180</z>
+                        <z>184</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5775,7 +5891,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30201">
+                <instance type="chao" uid="30205">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5794,7 +5910,7 @@
                     <world>
                         <x>12256</x>
                         <y>864</y>
-                        <z>181</z>
+                        <z>185</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5804,7 +5920,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30202">
+                <instance type="chao" uid="30206">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5823,7 +5939,7 @@
                     <world>
                         <x>12320</x>
                         <y>864</y>
-                        <z>182</z>
+                        <z>186</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5833,7 +5949,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30203">
+                <instance type="chao" uid="30207">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5852,7 +5968,7 @@
                     <world>
                         <x>12384</x>
                         <y>864</y>
-                        <z>183</z>
+                        <z>187</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5862,7 +5978,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30204">
+                <instance type="chao" uid="30208">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5881,7 +5997,7 @@
                     <world>
                         <x>12448</x>
                         <y>864</y>
-                        <z>184</z>
+                        <z>188</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5891,7 +6007,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30205">
+                <instance type="chao" uid="30209">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5910,7 +6026,7 @@
                     <world>
                         <x>12512</x>
                         <y>864</y>
-                        <z>185</z>
+                        <z>189</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5920,7 +6036,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30206">
+                <instance type="chao" uid="30210">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5939,7 +6055,7 @@
                     <world>
                         <x>12576</x>
                         <y>864</y>
-                        <z>186</z>
+                        <z>190</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5949,7 +6065,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30207">
+                <instance type="chao" uid="30211">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5968,7 +6084,7 @@
                     <world>
                         <x>12640</x>
                         <y>864</y>
-                        <z>187</z>
+                        <z>191</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -5978,7 +6094,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30208">
+                <instance type="chao" uid="30212">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -5997,7 +6113,7 @@
                     <world>
                         <x>12704</x>
                         <y>864</y>
-                        <z>188</z>
+                        <z>192</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6007,7 +6123,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30209">
+                <instance type="chao" uid="30213">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6026,7 +6142,7 @@
                     <world>
                         <x>12768</x>
                         <y>864</y>
-                        <z>189</z>
+                        <z>193</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6036,7 +6152,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30210">
+                <instance type="chao" uid="30214">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6055,7 +6171,7 @@
                     <world>
                         <x>12832</x>
                         <y>864</y>
-                        <z>190</z>
+                        <z>194</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6065,7 +6181,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30211">
+                <instance type="chao" uid="30215">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6084,7 +6200,7 @@
                     <world>
                         <x>12896</x>
                         <y>864</y>
-                        <z>191</z>
+                        <z>195</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6094,7 +6210,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30212">
+                <instance type="chao" uid="30216">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6113,7 +6229,7 @@
                     <world>
                         <x>12960</x>
                         <y>864</y>
-                        <z>192</z>
+                        <z>196</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6123,7 +6239,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30213">
+                <instance type="chao" uid="30217">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6142,7 +6258,7 @@
                     <world>
                         <x>13024</x>
                         <y>864</y>
-                        <z>193</z>
+                        <z>197</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6152,7 +6268,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30214">
+                <instance type="chao" uid="30218">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6171,7 +6287,7 @@
                     <world>
                         <x>13088</x>
                         <y>864</y>
-                        <z>194</z>
+                        <z>198</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6181,7 +6297,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30215">
+                <instance type="chao" uid="30219">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6200,7 +6316,7 @@
                     <world>
                         <x>13152</x>
                         <y>864</y>
-                        <z>195</z>
+                        <z>199</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6210,7 +6326,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30216">
+                <instance type="chao" uid="30220">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6229,7 +6345,7 @@
                     <world>
                         <x>13216</x>
                         <y>864</y>
-                        <z>196</z>
+                        <z>200</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6239,7 +6355,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30217">
+                <instance type="chao" uid="30221">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6258,7 +6374,7 @@
                     <world>
                         <x>13280</x>
                         <y>864</y>
-                        <z>197</z>
+                        <z>201</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6268,7 +6384,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30218">
+                <instance type="chao" uid="30222">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6287,7 +6403,7 @@
                     <world>
                         <x>13344</x>
                         <y>864</y>
-                        <z>198</z>
+                        <z>202</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6297,7 +6413,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30219">
+                <instance type="chao" uid="30223">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6316,7 +6432,7 @@
                     <world>
                         <x>13408</x>
                         <y>864</y>
-                        <z>199</z>
+                        <z>203</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6326,7 +6442,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30220">
+                <instance type="chao" uid="30224">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6345,7 +6461,7 @@
                     <world>
                         <x>13472</x>
                         <y>864</y>
-                        <z>200</z>
+                        <z>204</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6355,7 +6471,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30221">
+                <instance type="chao" uid="30225">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6374,7 +6490,7 @@
                     <world>
                         <x>13536</x>
                         <y>864</y>
-                        <z>201</z>
+                        <z>205</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6384,7 +6500,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30222">
+                <instance type="chao" uid="30226">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6403,7 +6519,7 @@
                     <world>
                         <x>13600</x>
                         <y>864</y>
-                        <z>202</z>
+                        <z>206</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6413,7 +6529,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30223">
+                <instance type="chao" uid="30227">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6432,7 +6548,7 @@
                     <world>
                         <x>13664</x>
                         <y>864</y>
-                        <z>203</z>
+                        <z>207</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6442,7 +6558,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30224">
+                <instance type="chao" uid="30228">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6461,7 +6577,7 @@
                     <world>
                         <x>13728</x>
                         <y>864</y>
-                        <z>204</z>
+                        <z>208</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6471,7 +6587,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30225">
+                <instance type="chao" uid="30229">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6490,7 +6606,7 @@
                     <world>
                         <x>13792</x>
                         <y>864</y>
-                        <z>205</z>
+                        <z>209</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6500,7 +6616,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30226">
+                <instance type="chao" uid="30230">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6519,7 +6635,7 @@
                     <world>
                         <x>13856</x>
                         <y>864</y>
-                        <z>206</z>
+                        <z>210</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6529,7 +6645,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30227">
+                <instance type="chao" uid="30231">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6548,7 +6664,7 @@
                     <world>
                         <x>13920</x>
                         <y>864</y>
-                        <z>207</z>
+                        <z>211</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6558,7 +6674,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30228">
+                <instance type="chao" uid="30232">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6577,7 +6693,7 @@
                     <world>
                         <x>13984</x>
                         <y>864</y>
-                        <z>208</z>
+                        <z>212</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6587,7 +6703,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30229">
+                <instance type="chao" uid="30233">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6606,7 +6722,7 @@
                     <world>
                         <x>14048</x>
                         <y>864</y>
-                        <z>209</z>
+                        <z>213</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6616,7 +6732,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30230">
+                <instance type="chao" uid="30234">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6635,7 +6751,7 @@
                     <world>
                         <x>14112</x>
                         <y>864</y>
-                        <z>210</z>
+                        <z>214</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6645,7 +6761,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30231">
+                <instance type="chao" uid="30235">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6664,7 +6780,7 @@
                     <world>
                         <x>14176</x>
                         <y>864</y>
-                        <z>211</z>
+                        <z>215</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6674,7 +6790,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30232">
+                <instance type="chao" uid="30236">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6693,7 +6809,7 @@
                     <world>
                         <x>14240</x>
                         <y>864</y>
-                        <z>212</z>
+                        <z>216</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6703,7 +6819,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30233">
+                <instance type="chao" uid="30237">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6722,7 +6838,7 @@
                     <world>
                         <x>14304</x>
                         <y>864</y>
-                        <z>213</z>
+                        <z>217</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6732,7 +6848,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30234">
+                <instance type="chao" uid="30238">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6751,7 +6867,7 @@
                     <world>
                         <x>14368</x>
                         <y>864</y>
-                        <z>214</z>
+                        <z>218</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6761,7 +6877,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30235">
+                <instance type="chao" uid="30239">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6780,7 +6896,7 @@
                     <world>
                         <x>14432</x>
                         <y>864</y>
-                        <z>215</z>
+                        <z>219</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6790,7 +6906,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30236">
+                <instance type="chao" uid="30240">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6809,7 +6925,7 @@
                     <world>
                         <x>14496</x>
                         <y>864</y>
-                        <z>216</z>
+                        <z>220</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6819,7 +6935,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30237">
+                <instance type="chao" uid="30241">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6838,7 +6954,7 @@
                     <world>
                         <x>14560</x>
                         <y>864</y>
-                        <z>217</z>
+                        <z>221</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6848,7 +6964,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30238">
+                <instance type="chao" uid="30242">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6867,7 +6983,7 @@
                     <world>
                         <x>14624</x>
                         <y>864</y>
-                        <z>218</z>
+                        <z>222</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6877,7 +6993,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30239">
+                <instance type="chao" uid="30243">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6896,7 +7012,7 @@
                     <world>
                         <x>14688</x>
                         <y>864</y>
-                        <z>219</z>
+                        <z>223</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6906,7 +7022,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30240">
+                <instance type="chao" uid="30244">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6925,7 +7041,7 @@
                     <world>
                         <x>14752</x>
                         <y>864</y>
-                        <z>220</z>
+                        <z>224</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6935,7 +7051,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30241">
+                <instance type="chao" uid="30245">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6954,7 +7070,7 @@
                     <world>
                         <x>14816</x>
                         <y>864</y>
-                        <z>221</z>
+                        <z>225</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6964,7 +7080,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30242">
+                <instance type="chao" uid="30246">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -6983,7 +7099,7 @@
                     <world>
                         <x>14880</x>
                         <y>864</y>
-                        <z>222</z>
+                        <z>226</z>
                         <width>64</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -6993,7 +7109,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chao" uid="30243">
+                <instance type="chao" uid="30247">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7012,125 +7128,9 @@
                     <world>
                         <x>14944</x>
                         <y>864</y>
-                        <z>223</z>
+                        <z>227</z>
                         <width>64</width>
                         <height>192</height>
-                        <depth>0</depth>
-                        <hotspotX>0.5</hotspotX>
-                        <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="plataforma" uid="30244">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <behavior-instances>
-                        <behavior-instance type="Jumpthru">
-                            <properties>
-                                <initial-state>Enabled</initial-state>
-                            </properties>
-                        </behavior-instance>
-                    </behavior-instances>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>7904</x>
-                        <y>576</y>
-                        <z>224</z>
-                        <width>192</width>
-                        <height>32</height>
-                        <depth>0</depth>
-                        <hotspotX>0.5</hotspotX>
-                        <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="plataforma" uid="30245">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <behavior-instances>
-                        <behavior-instance type="Jumpthru">
-                            <properties>
-                                <initial-state>Enabled</initial-state>
-                            </properties>
-                        </behavior-instance>
-                    </behavior-instances>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>8096</x>
-                        <y>576</y>
-                        <z>225</z>
-                        <width>192</width>
-                        <height>32</height>
-                        <depth>0</depth>
-                        <hotspotX>0.5</hotspotX>
-                        <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="plataforma" uid="30246">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <behavior-instances>
-                        <behavior-instance type="Jumpthru">
-                            <properties>
-                                <initial-state>Enabled</initial-state>
-                            </properties>
-                        </behavior-instance>
-                    </behavior-instances>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>8288</x>
-                        <y>576</y>
-                        <z>226</z>
-                        <width>192</width>
-                        <height>32</height>
-                        <depth>0</depth>
-                        <hotspotX>0.5</hotspotX>
-                        <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="plataforma" uid="30247">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <behavior-instances>
-                        <behavior-instance type="Jumpthru">
-                            <properties>
-                                <initial-state>Enabled</initial-state>
-                            </properties>
-                        </behavior-instance>
-                    </behavior-instances>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>8480</x>
-                        <y>576</y>
-                        <z>227</z>
-                        <width>192</width>
-                        <height>32</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7155,7 +7155,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9056</x>
+                        <x>7904</x>
                         <y>576</y>
                         <z>228</z>
                         <width>192</width>
@@ -7184,7 +7184,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9248</x>
+                        <x>8096</x>
                         <y>576</y>
                         <z>229</z>
                         <width>192</width>
@@ -7213,7 +7213,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9440</x>
+                        <x>8288</x>
                         <y>576</y>
                         <z>230</z>
                         <width>192</width>
@@ -7242,7 +7242,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9632</x>
+                        <x>8480</x>
                         <y>576</y>
                         <z>231</z>
                         <width>192</width>
@@ -7254,7 +7254,123 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="plataformaMovel" uid="30252">
+                <instance type="plataforma" uid="30252">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Jumpthru">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>9056</x>
+                        <y>576</y>
+                        <z>232</z>
+                        <width>192</width>
+                        <height>32</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="plataforma" uid="30253">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Jumpthru">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>9248</x>
+                        <y>576</y>
+                        <z>233</z>
+                        <width>192</width>
+                        <height>32</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="plataforma" uid="30254">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Jumpthru">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>9440</x>
+                        <y>576</y>
+                        <z>234</z>
+                        <width>192</width>
+                        <height>32</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="plataforma" uid="30255">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Jumpthru">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>9632</x>
+                        <y>576</y>
+                        <z>235</z>
+                        <width>192</width>
+                        <height>32</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="plataformaMovel" uid="30256">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7286,7 +7402,7 @@
                     <world>
                         <x>5696</x>
                         <y>684</y>
-                        <z>232</z>
+                        <z>236</z>
                         <width>192</width>
                         <height>32</height>
                         <depth>0</depth>
@@ -7296,7 +7412,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="plataformaMovel" uid="30253">
+                <instance type="plataformaMovel" uid="30257">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7328,7 +7444,7 @@
                     <world>
                         <x>5888</x>
                         <y>684</y>
-                        <z>233</z>
+                        <z>237</z>
                         <width>192</width>
                         <height>32</height>
                         <depth>0</depth>
@@ -7338,7 +7454,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="plataformaMovel" uid="30254">
+                <instance type="plataformaMovel" uid="30258">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7370,7 +7486,7 @@
                     <world>
                         <x>6090</x>
                         <y>716</y>
-                        <z>234</z>
+                        <z>238</z>
                         <width>192</width>
                         <height>32</height>
                         <depth>0</depth>
@@ -7380,7 +7496,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="plataformaMovel" uid="30255">
+                <instance type="plataformaMovel" uid="30259">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7412,125 +7528,9 @@
                     <world>
                         <x>6282</x>
                         <y>716</y>
-                        <z>235</z>
+                        <z>239</z>
                         <width>192</width>
                         <height>32</height>
-                        <depth>0</depth>
-                        <hotspotX>0.5</hotspotX>
-                        <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="rampa" uid="30256">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <behavior-instances>
-                        <behavior-instance type="Solid">
-                            <properties>
-                                <initial-state>Enabled</initial-state>
-                            </properties>
-                        </behavior-instance>
-                    </behavior-instances>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>1152</x>
-                        <y>704</y>
-                        <z>236</z>
-                        <width>384</width>
-                        <height>128</height>
-                        <depth>0</depth>
-                        <hotspotX>0.5</hotspotX>
-                        <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="rampa" uid="30257">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <behavior-instances>
-                        <behavior-instance type="Solid">
-                            <properties>
-                                <initial-state>Enabled</initial-state>
-                            </properties>
-                        </behavior-instance>
-                    </behavior-instances>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>2432</x>
-                        <y>704</y>
-                        <z>237</z>
-                        <width>384</width>
-                        <height>128</height>
-                        <depth>0</depth>
-                        <hotspotX>0.5</hotspotX>
-                        <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="rampaG" uid="30258">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <behavior-instances>
-                        <behavior-instance type="Solid">
-                            <properties>
-                                <initial-state>Enabled</initial-state>
-                            </properties>
-                        </behavior-instance>
-                    </behavior-instances>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>3584</x>
-                        <y>672</y>
-                        <z>238</z>
-                        <width>512</width>
-                        <height>192</height>
-                        <depth>0</depth>
-                        <hotspotX>0.5</hotspotX>
-                        <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="rampa" uid="30259">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <behavior-instances>
-                        <behavior-instance type="Solid">
-                            <properties>
-                                <initial-state>Enabled</initial-state>
-                            </properties>
-                        </behavior-instance>
-                    </behavior-instances>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>5184</x>
-                        <y>704</y>
-                        <z>239</z>
-                        <width>384</width>
-                        <height>128</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7555,7 +7555,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>7232</x>
+                        <x>1152</x>
                         <y>704</y>
                         <z>240</z>
                         <width>384</width>
@@ -7584,8 +7584,8 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>8512</x>
-                        <y>496</y>
+                        <x>2432</x>
+                        <y>704</y>
                         <z>241</z>
                         <width>384</width>
                         <height>128</height>
@@ -7596,7 +7596,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="rampa" uid="30262">
+                <instance type="rampaG" uid="30262">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7613,11 +7613,11 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>10240</x>
-                        <y>704</y>
+                        <x>3584</x>
+                        <y>672</y>
                         <z>242</z>
-                        <width>384</width>
-                        <height>128</height>
+                        <width>512</width>
+                        <height>192</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7625,7 +7625,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="rampaG" uid="30263">
+                <instance type="rampa" uid="30263">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7642,11 +7642,11 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>11520</x>
-                        <y>672</y>
+                        <x>5184</x>
+                        <y>704</y>
                         <z>243</z>
-                        <width>512</width>
-                        <height>192</height>
+                        <width>384</width>
+                        <height>128</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7671,7 +7671,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>13440</x>
+                        <x>7232</x>
                         <y>704</y>
                         <z>244</z>
                         <width>384</width>
@@ -7683,7 +7683,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="lombada" uid="30265">
+                <instance type="rampa" uid="30265">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7700,11 +7700,11 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>600</x>
-                        <y>756</y>
+                        <x>8512</x>
+                        <y>496</y>
                         <z>245</z>
-                        <width>128</width>
-                        <height>24</height>
+                        <width>384</width>
+                        <height>128</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7712,7 +7712,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="lombada" uid="30266">
+                <instance type="rampa" uid="30266">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7729,11 +7729,11 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>2000</x>
-                        <y>756</y>
+                        <x>10240</x>
+                        <y>704</y>
                         <z>246</z>
-                        <width>128</width>
-                        <height>24</height>
+                        <width>384</width>
+                        <height>128</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7741,7 +7741,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="lombada" uid="30267">
+                <instance type="rampaG" uid="30267">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7758,11 +7758,11 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>7700</x>
-                        <y>756</y>
+                        <x>11520</x>
+                        <y>672</y>
                         <z>247</z>
-                        <width>128</width>
-                        <height>24</height>
+                        <width>512</width>
+                        <height>192</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7770,7 +7770,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="lombada" uid="30268">
+                <instance type="rampa" uid="30268">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -7787,11 +7787,11 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>8000</x>
-                        <y>756</y>
+                        <x>13440</x>
+                        <y>704</y>
                         <z>248</z>
-                        <width>128</width>
-                        <height>24</height>
+                        <width>384</width>
+                        <height>128</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7816,7 +7816,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>8900</x>
+                        <x>600</x>
                         <y>756</y>
                         <z>249</z>
                         <width>128</width>
@@ -7845,7 +7845,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9300</x>
+                        <x>2000</x>
                         <y>756</y>
                         <z>250</z>
                         <width>128</width>
@@ -7874,7 +7874,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>12600</x>
+                        <x>7700</x>
                         <y>756</y>
                         <z>251</z>
                         <width>128</width>
@@ -7903,7 +7903,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>12900</x>
+                        <x>8000</x>
                         <y>756</y>
                         <z>252</z>
                         <width>128</width>
@@ -7915,21 +7915,28 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="espinho" uid="30273">
+                <instance type="lombada" uid="30273">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
                         <initial-frame>0</initial-frame>
                         <collisions>Enabled</collisions>
                     </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Solid">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>1408</x>
-                        <y>752</y>
+                        <x>8900</x>
+                        <y>756</y>
                         <z>253</z>
-                        <width>64</width>
-                        <height>32</height>
+                        <width>128</width>
+                        <height>24</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7937,21 +7944,28 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="espinho" uid="30274">
+                <instance type="lombada" uid="30274">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
                         <initial-frame>0</initial-frame>
                         <collisions>Enabled</collisions>
                     </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Solid">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>1472</x>
-                        <y>752</y>
+                        <x>9300</x>
+                        <y>756</y>
                         <z>254</z>
-                        <width>64</width>
-                        <height>32</height>
+                        <width>128</width>
+                        <height>24</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7959,21 +7973,28 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="espinho" uid="30275">
+                <instance type="lombada" uid="30275">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
                         <initial-frame>0</initial-frame>
                         <collisions>Enabled</collisions>
                     </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Solid">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>1536</x>
-                        <y>752</y>
+                        <x>12600</x>
+                        <y>756</y>
                         <z>255</z>
-                        <width>64</width>
-                        <height>32</height>
+                        <width>128</width>
+                        <height>24</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -7981,21 +8002,28 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="espinho" uid="30276">
+                <instance type="lombada" uid="30276">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
                         <initial-frame>0</initial-frame>
                         <collisions>Enabled</collisions>
                     </properties>
+                    <behavior-instances>
+                        <behavior-instance type="Solid">
+                            <properties>
+                                <initial-state>Enabled</initial-state>
+                            </properties>
+                        </behavior-instance>
+                    </behavior-instances>
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>2688</x>
-                        <y>752</y>
+                        <x>12900</x>
+                        <y>756</y>
                         <z>256</z>
-                        <width>64</width>
-                        <height>32</height>
+                        <width>128</width>
+                        <height>24</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
@@ -8013,7 +8041,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>2752</x>
+                        <x>1408</x>
                         <y>752</y>
                         <z>257</z>
                         <width>64</width>
@@ -8035,7 +8063,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>2816</x>
+                        <x>1472</x>
                         <y>752</y>
                         <z>258</z>
                         <width>64</width>
@@ -8057,7 +8085,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5440</x>
+                        <x>1536</x>
                         <y>752</y>
                         <z>259</z>
                         <width>64</width>
@@ -8079,7 +8107,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5504</x>
+                        <x>2688</x>
                         <y>752</y>
                         <z>260</z>
                         <width>64</width>
@@ -8101,7 +8129,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5568</x>
+                        <x>2752</x>
                         <y>752</y>
                         <z>261</z>
                         <width>64</width>
@@ -8123,7 +8151,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5632</x>
+                        <x>2816</x>
                         <y>752</y>
                         <z>262</z>
                         <width>64</width>
@@ -8145,7 +8173,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5696</x>
+                        <x>5440</x>
                         <y>752</y>
                         <z>263</z>
                         <width>64</width>
@@ -8167,7 +8195,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5760</x>
+                        <x>5504</x>
                         <y>752</y>
                         <z>264</z>
                         <width>64</width>
@@ -8189,7 +8217,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5824</x>
+                        <x>5568</x>
                         <y>752</y>
                         <z>265</z>
                         <width>64</width>
@@ -8211,7 +8239,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5888</x>
+                        <x>5632</x>
                         <y>752</y>
                         <z>266</z>
                         <width>64</width>
@@ -8233,7 +8261,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>5952</x>
+                        <x>5696</x>
                         <y>752</y>
                         <z>267</z>
                         <width>64</width>
@@ -8255,7 +8283,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>6016</x>
+                        <x>5760</x>
                         <y>752</y>
                         <z>268</z>
                         <width>64</width>
@@ -8277,7 +8305,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>6080</x>
+                        <x>5824</x>
                         <y>752</y>
                         <z>269</z>
                         <width>64</width>
@@ -8299,7 +8327,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>6144</x>
+                        <x>5888</x>
                         <y>752</y>
                         <z>270</z>
                         <width>64</width>
@@ -8321,7 +8349,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>6208</x>
+                        <x>5952</x>
                         <y>752</y>
                         <z>271</z>
                         <width>64</width>
@@ -8343,7 +8371,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>6272</x>
+                        <x>6016</x>
                         <y>752</y>
                         <z>272</z>
                         <width>64</width>
@@ -8355,7 +8383,95 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="muro" uid="30293">
+                <instance type="espinho" uid="30293">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>6080</x>
+                        <y>752</y>
+                        <z>273</z>
+                        <width>64</width>
+                        <height>32</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="espinho" uid="30294">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>6144</x>
+                        <y>752</y>
+                        <z>274</z>
+                        <width>64</width>
+                        <height>32</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="espinho" uid="30295">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>6208</x>
+                        <y>752</y>
+                        <z>275</z>
+                        <width>64</width>
+                        <height>32</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="espinho" uid="30296">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>6272</x>
+                        <y>752</y>
+                        <z>276</z>
+                        <width>64</width>
+                        <height>32</height>
+                        <depth>0</depth>
+                        <hotspotX>0.5</hotspotX>
+                        <hotspotY>0.5</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="muro" uid="30297">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -8374,100 +8490,12 @@
                     <world>
                         <x>10500</x>
                         <y>704</y>
-                        <z>273</z>
+                        <z>277</z>
                         <width>64</width>
                         <height>128</height>
                         <depth>0</depth>
                         <hotspotX>0.5</hotspotX>
                         <hotspotY>0.5</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="comida" uid="30294">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>1427</x>
-                        <y>420</y>
-                        <z>274</z>
-                        <width>60</width>
-                        <height>43</height>
-                        <depth>0</depth>
-                        <hotspotX>0.4965</hotspotX>
-                        <hotspotY>0.5024</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="comida" uid="30295">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>1512</x>
-                        <y>429</y>
-                        <z>275</z>
-                        <width>60</width>
-                        <height>43</height>
-                        <depth>0</depth>
-                        <hotspotX>0.4965</hotspotX>
-                        <hotspotY>0.5024</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="comida" uid="30296">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>10515</x>
-                        <y>420</y>
-                        <z>276</z>
-                        <width>60</width>
-                        <height>43</height>
-                        <depth>0</depth>
-                        <hotspotX>0.4965</hotspotX>
-                        <hotspotY>0.5024</hotspotY>
-                        <angle>0</angle>
-                        <opacity>1</opacity>
-                    </world>
-                </instance>
-                <instance type="comida" uid="30297">
-                    <properties>
-                        <initial-visibility>Visible</initial-visibility>
-                        <initial-animation>Default</initial-animation>
-                        <initial-frame>0</initial-frame>
-                        <collisions>Enabled</collisions>
-                    </properties>
-                    <blend-mode>0</blend-mode>
-                    <effect-fallback>0</effect-fallback>
-                    <world>
-                        <x>10600</x>
-                        <y>429</y>
-                        <z>277</z>
-                        <width>60</width>
-                        <height>43</height>
-                        <depth>0</depth>
-                        <hotspotX>0.4965</hotspotX>
-                        <hotspotY>0.5024</hotspotY>
                         <angle>0</angle>
                         <opacity>1</opacity>
                     </world>
@@ -8482,8 +8510,8 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>10685</x>
-                        <y>532</y>
+                        <x>1427</x>
+                        <y>420</y>
                         <z>278</z>
                         <width>60</width>
                         <height>43</height>
@@ -8504,8 +8532,8 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>7900</x>
-                        <y>520</y>
+                        <x>1512</x>
+                        <y>429</y>
                         <z>279</z>
                         <width>60</width>
                         <height>43</height>
@@ -8526,8 +8554,8 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>7990</x>
-                        <y>520</y>
+                        <x>10515</x>
+                        <y>420</y>
                         <z>280</z>
                         <width>60</width>
                         <height>43</height>
@@ -8548,8 +8576,8 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>8080</x>
-                        <y>520</y>
+                        <x>10600</x>
+                        <y>429</y>
                         <z>281</z>
                         <width>60</width>
                         <height>43</height>
@@ -8570,8 +8598,8 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>8170</x>
-                        <y>520</y>
+                        <x>10685</x>
+                        <y>532</y>
                         <z>282</z>
                         <width>60</width>
                         <height>43</height>
@@ -8592,7 +8620,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>8260</x>
+                        <x>7900</x>
                         <y>520</y>
                         <z>283</z>
                         <width>60</width>
@@ -8614,7 +8642,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>8350</x>
+                        <x>7990</x>
                         <y>520</y>
                         <z>284</z>
                         <width>60</width>
@@ -8636,7 +8664,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9050</x>
+                        <x>8080</x>
                         <y>520</y>
                         <z>285</z>
                         <width>60</width>
@@ -8658,7 +8686,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9140</x>
+                        <x>8170</x>
                         <y>520</y>
                         <z>286</z>
                         <width>60</width>
@@ -8680,7 +8708,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9230</x>
+                        <x>8260</x>
                         <y>520</y>
                         <z>287</z>
                         <width>60</width>
@@ -8702,7 +8730,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9320</x>
+                        <x>8350</x>
                         <y>520</y>
                         <z>288</z>
                         <width>60</width>
@@ -8724,7 +8752,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9410</x>
+                        <x>9050</x>
                         <y>520</y>
                         <z>289</z>
                         <width>60</width>
@@ -8746,7 +8774,7 @@
                     <blend-mode>0</blend-mode>
                     <effect-fallback>0</effect-fallback>
                     <world>
-                        <x>9500</x>
+                        <x>9140</x>
                         <y>520</y>
                         <z>290</z>
                         <width>60</width>
@@ -8758,7 +8786,95 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="chegada" uid="30311">
+                <instance type="comida" uid="30311">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>9230</x>
+                        <y>520</y>
+                        <z>291</z>
+                        <width>60</width>
+                        <height>43</height>
+                        <depth>0</depth>
+                        <hotspotX>0.4965</hotspotX>
+                        <hotspotY>0.5024</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="comida" uid="30312">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>9320</x>
+                        <y>520</y>
+                        <z>292</z>
+                        <width>60</width>
+                        <height>43</height>
+                        <depth>0</depth>
+                        <hotspotX>0.4965</hotspotX>
+                        <hotspotY>0.5024</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="comida" uid="30313">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>9410</x>
+                        <y>520</y>
+                        <z>293</z>
+                        <width>60</width>
+                        <height>43</height>
+                        <depth>0</depth>
+                        <hotspotX>0.4965</hotspotX>
+                        <hotspotY>0.5024</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="comida" uid="30314">
+                    <properties>
+                        <initial-visibility>Visible</initial-visibility>
+                        <initial-animation>Default</initial-animation>
+                        <initial-frame>0</initial-frame>
+                        <collisions>Enabled</collisions>
+                    </properties>
+                    <blend-mode>0</blend-mode>
+                    <effect-fallback>0</effect-fallback>
+                    <world>
+                        <x>9500</x>
+                        <y>520</y>
+                        <z>294</z>
+                        <width>60</width>
+                        <height>43</height>
+                        <depth>0</depth>
+                        <hotspotX>0.4965</hotspotX>
+                        <hotspotY>0.5024</hotspotY>
+                        <angle>0</angle>
+                        <opacity>1</opacity>
+                    </world>
+                </instance>
+                <instance type="chegada" uid="30315">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -8770,7 +8886,7 @@
                     <world>
                         <x>14500</x>
                         <y>672</y>
-                        <z>291</z>
+                        <z>295</z>
                         <width>128</width>
                         <height>192</height>
                         <depth>0</depth>
@@ -8780,7 +8896,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="motoCol" uid="30312">
+                <instance type="motoCol" uid="30316">
                     <properties>
                         <initial-visibility>Invisible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -8813,7 +8929,7 @@
                     <world>
                         <x>200</x>
                         <y>736</y>
-                        <z>292</z>
+                        <z>296</z>
                         <width>100</width>
                         <height>60</height>
                         <depth>0</depth>
@@ -8823,7 +8939,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="moto" uid="30313">
+                <instance type="moto" uid="30317">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -8835,7 +8951,7 @@
                     <world>
                         <x>200</x>
                         <y>737</y>
-                        <z>293</z>
+                        <z>297</z>
                         <width>140.017</width>
                         <height>85.750008</height>
                         <depth>0</depth>
@@ -8864,7 +8980,7 @@
             <blend-mode>0</blend-mode>
             <effect-fallback>0</effect-fallback>
             <instances>
-                <instance type="textTempo" uid="30314">
+                <instance type="textTempo" uid="30318">
                     <properties>
                         <text>TEMPO 00:55</text>
                         <initial-visibility>Visible</initial-visibility>
@@ -8888,7 +9004,7 @@
                         <hotspotX>0</hotspotX>
                     </world>
                 </instance>
-                <instance type="textScore" uid="30315">
+                <instance type="textScore" uid="30319">
                     <properties>
                         <text>PONTOS 0</text>
                         <initial-visibility>Visible</initial-visibility>
@@ -8912,7 +9028,7 @@
                         <hotspotX>0</hotspotX>
                     </world>
                 </instance>
-                <instance type="textCombo" uid="30316">
+                <instance type="textCombo" uid="30320">
                     <properties>
                         <text></text>
                         <initial-visibility>Visible</initial-visibility>
@@ -8936,7 +9052,7 @@
                         <hotspotX>0</hotspotX>
                     </world>
                 </instance>
-                <instance type="iconeLanche" uid="30317">
+                <instance type="iconeLanche" uid="30321">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -8958,7 +9074,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="barraLancheFundo" uid="30318">
+                <instance type="barraLancheFundo" uid="30322">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -8980,7 +9096,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="barraLanche" uid="30319">
+                <instance type="barraLanche" uid="30323">
                     <properties>
                         <initial-visibility>Visible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -9002,7 +9118,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="textLanche" uid="30320">
+                <instance type="textLanche" uid="30324">
                     <properties>
                         <text>LANCHE 100%</text>
                         <initial-visibility>Visible</initial-visibility>
@@ -9026,7 +9142,7 @@
                         <hotspotX>0</hotspotX>
                     </world>
                 </instance>
-                <instance type="textFx" uid="30321">
+                <instance type="textFx" uid="30325">
                     <properties>
                         <text></text>
                         <initial-visibility>Visible</initial-visibility>
@@ -9050,7 +9166,7 @@
                         <hotspotX>0</hotspotX>
                     </world>
                 </instance>
-                <instance type="textDica" uid="30322">
+                <instance type="textDica" uid="30326">
                     <properties>
                         <text>FASE 3 - A ENTREGA FINAL: pedido urgente da Rango Express. Agora é sem dicas!</text>
                         <initial-visibility>Visible</initial-visibility>
@@ -9074,7 +9190,7 @@
                         <hotspotX>0</hotspotX>
                     </world>
                 </instance>
-                <instance type="painelResultado" uid="30323">
+                <instance type="painelResultado" uid="30327">
                     <properties>
                         <initial-visibility>Invisible</initial-visibility>
                         <initial-animation>Default</initial-animation>
@@ -9096,7 +9212,7 @@
                         <opacity>1</opacity>
                     </world>
                 </instance>
-                <instance type="textResultado" uid="30324">
+                <instance type="textResultado" uid="30328">
                     <properties>
                         <text></text>
                         <initial-visibility>Invisible</initial-visibility>
