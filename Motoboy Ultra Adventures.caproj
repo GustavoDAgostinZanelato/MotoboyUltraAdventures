@@ -10,6 +10,7 @@
     <unique-id>wl9loagt0o33</unique-id>
     <saved-with-version>28000</saved-with-version>
     <used-plugins>
+        <plugin author="Scirra" id="Audio" version="1">Audio</plugin>
         <plugin author="Scirra" id="Keyboard" version="1">Keyboard</plugin>
         <plugin author="Scirra" id="Mouse" version="1">Mouse</plugin>
         <plugin author="Scirra" id="Sprite" version="1">Sprite</plugin>
@@ -20,6 +21,7 @@
         <behavior author="Scirra" id="scrollto" version="1">Scroll To</behavior>
         <behavior author="Scirra" id="jumpthru" version="1">Jump-thru</behavior>
         <behavior author="Scirra" id="solid" version="1">Solid</behavior>
+        <behavior author="Scirra" id="Sin" version="1">Sine</behavior>
     </used-behaviors>
     <used-effects />
     <configurations>
@@ -652,6 +654,27 @@
         <object-type name="Mouse" sid="700000000000145">
             <plugin id="Mouse" />
         </object-type>
+        <object-type name="Audio" sid="460000000000001">
+            <plugin id="Audio" />
+        </object-type>
+        <object-type name="plataformaMovel" sid="460000000000002">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Jumpthru" sid="460000000000003">
+                    <behavior id="jumpthru" />
+                </behavior-type>
+                <behavior-type name="Sine" sid="460000000000004">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="460000000000005" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="Animations\plataformaMovel\Default\000.png">
+                        <collision-poly><point x="0" y="0" /><point x="1" y="0" /><point x="1" y="1" /><point x="0" y="1" /></collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
     </object-folder>
     <families />
     <layout-folder>
@@ -659,6 +682,8 @@
         <layout>ComoJogar.xml</layout>
         <layout>Creditos.xml</layout>
         <layout>Fase1.xml</layout>
+        <layout>Fase2.xml</layout>
+        <layout>Fase3.xml</layout>
     </layout-folder>
     <event-folder>
         <event-sheet>Menu.xml</event-sheet>
@@ -669,9 +694,77 @@
     <global-instances>
         <global-instance type="Keyboard" uid="3" />
         <global-instance type="Mouse" uid="9999" />
+        <global-instance type="Audio" uid="9990">
+            <properties>
+                <timescale-audio>Off</timescale-audio>
+                <saveload>All</saveload>
+                <play-in-background>No</play-in-background>
+                <positioned-audio></positioned-audio>
+                <panning-model>HRTF</panning-model>
+                <distance-model>Inverse</distance-model>
+                <listener-z-height>600</listener-z-height>
+                <reference-distance>600</reference-distance>
+                <maximum-distance>10000</maximum-distance>
+                <roll-off-factor>1</roll-off-factor>
+            </properties>
+        </global-instance>
     </global-instances>
-    <sounds-folder />
-    <music-folder />
+    <sounds-folder>
+        <file name="motor_freio.m4a" />
+        <file name="motor_freio.ogg" />
+        <file name="motor_normal.m4a" />
+        <file name="motor_normal.ogg" />
+        <file name="motor_turbo.m4a" />
+        <file name="motor_turbo.ogg" />
+        <file name="freio.m4a" />
+        <file name="freio.ogg" />
+        <file name="decolagem.m4a" />
+        <file name="decolagem.ogg" />
+        <file name="giro1.m4a" />
+        <file name="giro1.ogg" />
+        <file name="giro2.m4a" />
+        <file name="giro2.ogg" />
+        <file name="giro3.m4a" />
+        <file name="giro3.ogg" />
+        <file name="pouso.m4a" />
+        <file name="pouso.ogg" />
+        <file name="perfeito.m4a" />
+        <file name="perfeito.ogg" />
+        <file name="crunch.m4a" />
+        <file name="crunch.ogg" />
+        <file name="lombada.m4a" />
+        <file name="lombada.ogg" />
+        <file name="espinho.m4a" />
+        <file name="espinho.ogg" />
+        <file name="muro.m4a" />
+        <file name="muro.ogg" />
+        <file name="queda.m4a" />
+        <file name="queda.ogg" />
+        <file name="alerta.m4a" />
+        <file name="alerta.ogg" />
+        <file name="tempo_esgotado.m4a" />
+        <file name="tempo_esgotado.ogg" />
+        <file name="entrega.m4a" />
+        <file name="entrega.ogg" />
+        <file name="vitoria.m4a" />
+        <file name="vitoria.ogg" />
+        <file name="coleta.m4a" />
+        <file name="coleta.ogg" />
+        <file name="ui_mover.m4a" />
+        <file name="ui_mover.ogg" />
+        <file name="ui_ok.m4a" />
+        <file name="ui_ok.ogg" />
+    </sounds-folder>
+    <music-folder>
+        <file name="musica_menu.m4a" />
+        <file name="musica_menu.ogg" />
+        <file name="musica_fase1.m4a" />
+        <file name="musica_fase1.ogg" />
+        <file name="musica_fase2.m4a" />
+        <file name="musica_fase2.ogg" />
+        <file name="musica_fase3.m4a" />
+        <file name="musica_fase3.ogg" />
+    </music-folder>
     <files-folder>
         <file-folder name="Icons">
             <file name="icon-16.png" />

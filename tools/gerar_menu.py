@@ -13,7 +13,7 @@ JOGO = os.path.join(RAIZ, "Event sheets", "Jogo.xml")
 BOM = "﻿"
 BS = chr(92)  # barra invertida
 W, H = 1600, 900
-_n = [700000000000000]
+_n = [710000000000000]  # 700... ja usados pelos object-types do menu no .caproj
 _uid = [9000]
 
 
@@ -60,9 +60,15 @@ def key_press(k):
     return cond(0, "On key pressed", "Keyboard", [(0, "Key", k)])
 
 
+def _novos_sids(xml):
+    """Copia de uma acao/condicao com SIDs novos (o Construct 2 espera SIDs unicos no projeto)."""
+    return re.sub(r'sid="\d+"', lambda _m: 'sid="%s"' % sid(), xml)
+
+
 def ev_teclas(keys, acts, extra=()):
     """Um evento por tecla (equivale a um OR, sem depender de OR-block no XML)."""
-    return "".join(ev([key_press(k)] + list(extra), acts) for k in keys)
+    return "".join(ev([key_press(k)] + [_novos_sids(c) if i else c for c in extra],
+                      [_novos_sids(a) if i else a for a in acts]) for i, k in enumerate(keys))
 
 
 def var(nome, valor, tipo="number"):
@@ -123,6 +129,29 @@ def clicado(obj):
 
 def uma_vez():
     return cond(-4, "Trigger once while true", "System")
+
+
+# ------------------------------------------------------------ audio (plugin Audio: Play = 0, Stop = 6, Is tag playing = 5)
+def tocar(arquivo, volume=0, tag="", loop=False):
+    return act(0, "Play", "Audio", [(0, "Audio file", arquivo), (2, "Loop", 1 if loop else 0),
+                                    (3, "Volume", volume), (1, "Tag (optional)", '"%s"' % tag)])
+
+
+def parar(tag):
+    return act(6, "Stop", "Audio", [(0, "Tag", '"%s"' % tag)])
+
+
+def tag_parada(tag):
+    """Condicao 'Is tag playing' invertida (tag NAO esta tocando)."""
+    return '<condition id="5" inverted="1" name="Is tag playing" sid="%s" type="Audio">%s</condition>' % (
+        sid(), P(0, "Tag", '"%s"' % tag))
+
+
+def musica_menu():
+    """Musica do menu (tag menu): segue tocando entre Menu, Como jogar e Creditos; corta o som das fases."""
+    return [comentario("Musica do menu: para a trilha/motor das fases e toca a do menu se ainda nao estiver tocando"),
+            ev([on_start()], [parar("musica"), parar("motor")]),
+            ev([on_start(), tag_parada("menu")], [tocar("musica_menu", -8, "menu", True)])]
 
 
 
@@ -222,8 +251,8 @@ def tela_menu():
         var("Sel", 0),
         ev([on_start()], [set_var("Sel", 0)]),
         comentario("Teclado: cima/baixo com loop"),
-        ev_teclas([38, 87], [add_var("Sel", -1)]),
-        ev_teclas([40, 83], [add_var("Sel", 1)]),
+        ev_teclas([38, 87], [add_var("Sel", -1), tocar("ui_mover", -10)]),
+        ev_teclas([40, 83], [add_var("Sel", 1), tocar("ui_mover", -10)]),
         ev([var_cmp("Sel", 2, 0)], [set_var("Sel", 2)]),
         ev([var_cmp("Sel", 4, 2)], [set_var("Sel", 0)]),
         comentario("Mouse: ao entrar com o cursor no botao ele vira a opcao selecionada; clique confirma"),
@@ -243,8 +272,8 @@ def tela_menu():
     ev_.append(comentario("Confirmar pelo teclado (Enter ou Espaco)"))
     for k in (13, 32):
         for i, (bt, tx, rot, lay) in enumerate(BOTOES):
-            ev_.append(ev([key_press(k), var_cmp("Sel", 0, i)], [go(lay)]))
-    ev_ += evento_cidade()
+            ev_.append(ev([key_press(k), var_cmp("Sel", 0, i)], [tocar("ui_ok", -6), go(lay)]))
+    ev_ += evento_cidade() + musica_menu()
     return layout("Menu", "Menu", ui), folha("Menu", ev_)
 
 
@@ -262,7 +291,7 @@ def tela_texto(nome, titulo, corpo, tam):
           inst_texto("textVoltar", "VOLTAR", W // 2 - BTN_W // 2, VOLTAR_Y - 20, BTN_W, 40, F(30), HOVER, "Center", z=30)]
     ev_ = [comentario("Tela %s: botao VOLTAR (mouse) ou Esc / Enter / Espaco volta ao menu" % nome),
            ] + ([ev([clicado("botaoVoltar")], [go("Menu")])] if MOUSE_ATIVO else []) + [
-           ev_teclas([27, 13, 32], [go("Menu")])] + evento_cidade()
+           ev_teclas([27, 13, 32], [tocar("ui_ok", -6), go("Menu")])] + evento_cidade() + musica_menu()
     return layout(nome, nome, ui), folha(nome, ev_)
 
 
@@ -279,7 +308,7 @@ COMO = ("MOVIMENTO\n"
         "OBJETIVO\n"
         "Chegue ao fim antes do tempo acabar. Cada manobra estraga\n"
         "o lanche... e rende mais pontos de estilo!\n"
-        "Esc: voltar ao menu durante a fase")
+        "Esc: menu  |  Fim da fase: [ENTER] proxima fase, [R] repetir")
 
 CRED = ("Artur Bristot ........ Game Designer / Level Designer\n"
         "Eric Garcia ........... Sound Designer / Narrative Designer\n"
@@ -287,7 +316,7 @@ CRED = ("Artur Bristot ........ Game Designer / Level Designer\n"
         "Gustavo D'Agostin ..... Artista Visual / UI Designer\n\n"
         "Projeto da disciplina de Desenvolvimento de Jogos\n"
         "Engenharia de Software - UniSATC\n"
-        "Engine: Construct 2\n\n"
+        "Engine: Construct 2 - Trilha e efeitos sonoros sintetizados pela equipe\n\n"
         "Inspirado em Urban Trial Playground, Elasto Mania, Joe Danger e Trials Rising.")
 
 
@@ -323,13 +352,14 @@ def patch_caproj():
         s = re.sub(r'\s*<object-type name="%s" sid="\d+">\s*<plugin id="Text" />\s*</object-type>' % velho, "", s)
     s = re.sub(r"<layout-folder>.*?</layout-folder>",
                "<layout-folder>\n        <layout>Menu.xml</layout>\n        <layout>ComoJogar.xml</layout>\n"
-               "        <layout>Creditos.xml</layout>\n        <layout>Fase1.xml</layout>\n    </layout-folder>",
+               "        <layout>Creditos.xml</layout>\n        <layout>Fase1.xml</layout>\n"
+               "        <layout>Fase2.xml</layout>\n        <layout>Fase3.xml</layout>\n    </layout-folder>",
                s, flags=re.S)
     s = re.sub(r"<event-folder>.*?</event-folder>",
                "<event-folder>\n        <event-sheet>Menu.xml</event-sheet>\n        <event-sheet>ComoJogar.xml</event-sheet>\n"
                "        <event-sheet>Creditos.xml</event-sheet>\n        <event-sheet>Jogo.xml</event-sheet>\n    </event-folder>",
                s, flags=re.S)
-    open(CAPROJ, "w", encoding="utf-8-sig", newline="\r\n").write(s)
+    open(CAPROJ, "w", encoding="utf-8-sig").write(s)
 
 
 def patch_jogo():
@@ -338,11 +368,11 @@ def patch_jogo():
         return
     bloco = comentario("VOLTAR AO MENU (Esc)") + ev([key_press(27)], [go("Menu")])
     s = s.replace("</events>", bloco + "</events>", 1)
-    open(JOGO, "w", encoding="utf-8-sig", newline="\r\n").write(s)
+    open(JOGO, "w", encoding="utf-8-sig").write(s)
 
 
 def grava(rel, txt):
-    open(os.path.join(RAIZ, rel), "w", encoding="utf-8", newline="\r\n").write(txt)
+    open(os.path.join(RAIZ, rel), "w", encoding="utf-8").write(txt)
 
 
 def main():
